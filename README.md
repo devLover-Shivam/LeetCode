@@ -6,6 +6,7 @@ My LeetCode journey documenting solutions, patterns, and problem-solving approac
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/devLover-Shivam/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/devLover-Shivam/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/devLover-Shivam/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/devLover-Shivam/LeetCode/tree/master/0206-reverse-linked-list) |
@@ -36,6 +37,7 @@ My LeetCode journey documenting solutions, patterns, and problem-solving approac
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/devLover-Shivam/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/devLover-Shivam/LeetCode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/devLover-Shivam/LeetCode/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/devLover-Shivam/LeetCode/tree/master/0206-reverse-linked-list) |
